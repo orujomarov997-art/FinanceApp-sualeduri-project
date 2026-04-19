@@ -1,0 +1,50 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/xelpasi"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/sk_edit_salary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="264dp"
+        android:hint="ხელფასი"
+        android:inputType="numberDecimal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/sk_edit_rent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="ქირა"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/sk_edit_salary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <EditText
+        android:id="@+id/sk_edit_food"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="საკვები"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/sk_edit_rent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/sk_btn_calculate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="გამოთვლა"
+        app:layout_constraintTop_toBottomOf="@id/sk_edit_food"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
